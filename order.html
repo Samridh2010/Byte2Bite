@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <style>
+    p{
+        text-align:center;
+        font-size: x-large;
+        color:#283618;
+    }
+    
+    button{
+        align-items: center;
+        background-color: rgb(63, 169, 63);
+        border-radius: 20px;
+        border-color: rgb(63, 169, 63);
+        color: white;
+    
+        width: 200px;
+        height: 40px;
+    }
+    
+    
+    .box{ 
+        border: 2px solid white;
+        background-color: white;
+        border-radius: 20px;
+        background-size: cover; 
+        background-position: center; 
+        background-repeat: no-repeat;
+        width: 40%;
+        height: 350px;
+        align-items: center;
+        margin: 35%;
+        margin-top: 15%;
+        opacity: 0.9;
+
+        
+        
+        
+    }
+    .box 
+    .container{
+    align-items: center;
+    display: block;
+    justify-content: center; 
+    height: 200px;
+}
+.container p{
+    font-size: 15px;
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    text-align: center;
+    color: #283618;
+}
+#data1{
+    border-color:rgb(63, 169, 63);
+    border-radius: 5px;
+}
+#data2{
+   border-color:rgb(63, 169, 63);
+   border-radius: 5px;
+}
+#data3{
+   border-color:rgb(63, 169, 63);
+   border-radius: 5px;
+}
+body{
+    background-image: url("./image3.png");
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    font-size:xx-large;
+}
+.container input{
+    width: 85%;
+    height: 30px;
+    border: 2px solid rgb(63, 169, 63);
+    border-radius: 10px;
+}
+</style>
+
+</head>
+<body>
+    <div class ="box">
+    <form class="container">
+        <h1>MY ORDER</h1>
+        <input type="text" id="data1" placeholder="Enter Address">
+        <br>
+        <br>
+        <input type="radio" id="data2" name="payment">
+        <p> Online Payment </p>
+        <input type="radio" id="data3" name="payment">
+        <p>Cash On Delivery</p>
+
+        <br>
+        <br>
+        <button><b>ORDER</b></button>
+    
+    </form>
+    </div>
+
+</body>
+</html>
